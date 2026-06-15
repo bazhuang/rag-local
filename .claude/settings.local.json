@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile app/keywords.py app/search.py app/server.py)",
+      "Bash(python3 -m py_compile app/keywords.py app/search.py app/server.py app/ui.py scripts/index_file.py scripts/index_kb.py)",
+      "Bash(.venv/bin/python -)",
+      "Bash(.venv/bin/python *)",
+      "Bash(python3 -m py_compile app/qdrant.py app/search.py app/server.py)",
+      "Bash(lsof -nP -iTCP:8000 -sTCP:LISTEN)",
+      "Bash(lsof -nP -iTCP:8501 -sTCP:LISTEN)",
+      "Bash(/Users/chenjiwen/work/rag-local/.venv/bin/python *)",
+      "Bash(curl -s -o /dev/null -w \"  API /api/v1/health -> HTTP %{http_code}\\\\n\" --retry-connrefused --retry 60 --retry-delay 1 --max-time 120 http://127.0.0.1:8000/api/v1/health)",
+      "Bash(curl -s -o /dev/null -w \"  UI / -> HTTP %{http_code}\\\\n\" --retry-connrefused --retry 60 --retry-delay 1 --max-time 120 http://127.0.0.1:8501)",
+      "Bash(~/.kimi-webbridge/bin/kimi-webbridge status *)",
+      "Bash(~/.kimi-webbridge/bin/kimi-webbridge start *)",
+      "Bash(~/.kimi-webbridge/bin/kimi-webbridge stop *)",
+      "Bash(.venv/bin/pip list *)"
+    ]
+  }
+}

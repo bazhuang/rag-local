@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 运行时产物（run.sh 生成）
+logs/
+.run/
+
+# 数据库与向量存储（运行时生成 / 二进制）
+data/sqlite/
+data/qdrant_storage/
+
+# 上传的原始文件（用户数据）
+data/files/
+
+# 嵌入模型（体积大，按 README 中说明下载）
+models/
+
+# macOS / 编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
